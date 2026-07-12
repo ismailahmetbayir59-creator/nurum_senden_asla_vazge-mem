@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mesafeler Bize Vız Gelir ❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body, html {
+            height: 100%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #111;
+            color: white;
+            overflow-x: hidden;
+        }
+        /* Arka plan fotoğrafı ayarları */
+        .bg-image {
+            background-image: url(https://i.ibb.co/7dzJCnXD/Whats-App-mage-2026-07-12-at-14-28-24.jpg); 
+            height: 100%; 
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            position: fixed;
+            width: 100%;
+            z-index: 1;
+        }
+        /* Fotoğrafı karartma katmanı */
+        .overlay {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.65);
+            z-index: 2;
+        }
+        /* İçerik alanı */
+        .container {
+            position: relative;
+            z-index: 3;
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        h1 {
+            font-size: 2.2rem;
+            color: #ff4757;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+        }
+        /* Mesaj kutusu tasarımı */
+        .message-box {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 25px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            color: #f1f2f6;
+        }
+        .highlight {
+            color: #ffa502;
+            font-weight: bold;
+        }
+        /* Müzik butonu tasarımı */
+        .music-btn {
+            background-color: #ff4757;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 5px 20px rgba(255, 71, 87, 0.4);
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+        .music-btn:active {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-image"></div>
+    <div class="overlay"></div>
+
+    <div class="container">
+        <h1>Aramızdaki Yollar Bize Engel Değil ❤️</h1>
+        
+        <div class="message-box">
+            <p>Ufak tefek tartışmalar, aramıza giren kilometreler bizim sevgimizi azaltamaz, aksine ne kadar güçlü olduğumuzu gösterir.</p>
+            <p>Haritalar ne derse desin, <span class="highlight">kalbim her an seninle atıyor.</span></p>
+            <p>Bizim hikayemiz mesafeleri aşacak kadar büyük. Seni çok seviyorum ve ne olursa olsun asla bırakmayacağım...</p>
+        </div>
+        
+        <!-- Müzik Butonu -->
+        <button class="music-btn" id="playBtn">🎵 Bizim İçin Çal</button>
+    </div>
+
+    <!-- Arka Plan Müzik Dosyası -->
+    <audio id="bgMusic" loop>
+        <source src="https://www.dropbox.com/scl/fi/3bsbxj3v65swdwqltenby/K-z-m_spotdown.org.mp3?rlkey=mv0hn8abbu64j2gpoki5nzxdn&st=gnvstn7s&dl=1" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const music = document.getElementById('bgMusic');
+        const btn = document.getElementById('playBtn');
+
+        btn.addEventListener('click', () => {
+            if (music.paused) {
+                music.play();
+                btn.innerText = "⏸️ Şarkımızı Durdur";
+                btn.style.backgroundColor = "#2ed573";
+            } else {
+                music.pause();
+                btn.innerText = "🎵 Bizim İçin Çal";
+                btn.style.backgroundColor = "#ff4757";
+            }
+        });
+    </script>
+</body>
+</html>
